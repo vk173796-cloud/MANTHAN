@@ -1,7 +1,9 @@
+import TodoList from "./TodoList";
+
 function App() {
   return (
     <div className="App">
-      <h1>Welcome to My React Application!</h1>
+      <TodoList />
     </div>
   );
 }
